@@ -15,4 +15,4 @@ Documenting my hands-on cybersecurity journey: Cisco NetAcad labs, TryHackMe wri
 - `02-python-security-scripts/` – Custom Python automation tools
 - `03-tryhackme-writeups/` – Step-by-step walkthroughs of completed rooms
 - `04-google-cert-labs/` – Linux, SQL, and SIEM notes
--
+
